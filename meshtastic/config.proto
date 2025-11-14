@@ -262,6 +262,11 @@ message Config {
      * Defaults to ENABLED
      */
     BuzzerMode buzzer_mode = 13;
+
+    /*
+     * Send the MAC address in nodeinfo
+     */
+    bool send_mac_address = 14;
   }
 
   /*
